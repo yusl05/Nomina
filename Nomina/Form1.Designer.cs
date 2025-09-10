@@ -42,6 +42,8 @@
             this.operacionesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.importarExcelToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip1 = new System.Windows.Forms.StatusStrip();
+            this.abrirToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.oFD = new System.Windows.Forms.OpenFileDialog();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
             this.splitContainer1.Panel2.SuspendLayout();
@@ -66,8 +68,8 @@
             this.splitContainer1.Panel2.BackColor = System.Drawing.SystemColors.ScrollBar;
             this.splitContainer1.Panel2.Controls.Add(this.statusStrip1);
             this.splitContainer1.Panel2.Controls.Add(this.cmB);
-            this.splitContainer1.Size = new System.Drawing.Size(1077, 410);
-            this.splitContainer1.SplitterDistance = 319;
+            this.splitContainer1.Size = new System.Drawing.Size(1291, 417);
+            this.splitContainer1.SplitterDistance = 324;
             this.splitContainer1.TabIndex = 0;
             // 
             // dGVDatos
@@ -86,14 +88,14 @@
             this.dGVDatos.Name = "dGVDatos";
             this.dGVDatos.RowHeadersWidth = 62;
             this.dGVDatos.RowTemplate.Height = 28;
-            this.dGVDatos.Size = new System.Drawing.Size(1077, 319);
+            this.dGVDatos.Size = new System.Drawing.Size(1291, 324);
             this.dGVDatos.TabIndex = 0;
             // 
             // cmB
             // 
             this.cmB.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.cmB.FormattingEnabled = true;
-            this.cmB.Location = new System.Drawing.Point(678, 2);
+            this.cmB.Location = new System.Drawing.Point(892, 2);
             this.cmB.Name = "cmB";
             this.cmB.Size = new System.Drawing.Size(396, 28);
             this.cmB.TabIndex = 0;
@@ -108,12 +110,14 @@
             this.operacionesToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(1077, 33);
+            this.menuStrip1.Size = new System.Drawing.Size(1291, 33);
             this.menuStrip1.TabIndex = 1;
             this.menuStrip1.Text = "menuStrip1";
             // 
             // archivoToolStripMenuItem
             // 
+            this.archivoToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.abrirToolStripMenuItem});
             this.archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
             this.archivoToolStripMenuItem.Size = new System.Drawing.Size(88, 29);
             this.archivoToolStripMenuItem.Text = "Archivo";
@@ -177,17 +181,29 @@
             // statusStrip1
             // 
             this.statusStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
-            this.statusStrip1.Location = new System.Drawing.Point(0, 65);
+            this.statusStrip1.Location = new System.Drawing.Point(0, 67);
             this.statusStrip1.Name = "statusStrip1";
-            this.statusStrip1.Size = new System.Drawing.Size(1077, 22);
+            this.statusStrip1.Size = new System.Drawing.Size(1291, 22);
             this.statusStrip1.TabIndex = 1;
             this.statusStrip1.Text = "statusStrip1";
+            // 
+            // abrirToolStripMenuItem
+            // 
+            this.abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
+            this.abrirToolStripMenuItem.Size = new System.Drawing.Size(270, 34);
+            this.abrirToolStripMenuItem.Text = "Abrir";
+            this.abrirToolStripMenuItem.Click += new System.EventHandler(this.abrirToolStripMenuItem_Click);
+            // 
+            // oFD
+            // 
+            this.oFD.FileName = "oFD";
+            this.oFD.Filter = "Archivos Excel|.xlsx";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1077, 443);
+            this.ClientSize = new System.Drawing.Size(1291, 450);
             this.Controls.Add(this.splitContainer1);
             this.Controls.Add(this.menuStrip1);
             this.Name = "Form1";
@@ -221,6 +237,8 @@
         private System.Windows.Forms.ToolStripMenuItem operacionesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem importarExcelToolStripMenuItem;
         private System.Windows.Forms.StatusStrip statusStrip1;
+        private System.Windows.Forms.ToolStripMenuItem abrirToolStripMenuItem;
+        private System.Windows.Forms.OpenFileDialog oFD;
     }
 }
 

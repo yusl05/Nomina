@@ -1,4 +1,5 @@
-﻿using System;
+﻿using OfficeOpenXml;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +16,16 @@ namespace Nomina
         public Form1()
         {
             InitializeComponent();
+        }
+
+        private void abrirToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (oFD.ShowDialog() == DialogResult.OK)
+            {
+                string archivo = oFD.FileName;
+                MessageBox.Show("Archivo seleccionado: " + archivo);
+                ExcelPackage.License.SetNonCommercialPersonal("Yushab Serrano");
+            }
         }
     }
 }
